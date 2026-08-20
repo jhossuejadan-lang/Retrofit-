@@ -1,0 +1,10 @@
+GUÍA PARA LA EJECUCIÓN DEL PROGRAMA DE RETROFIT
+El programa de retrofit está compuesto por tres archivos, los cuales deben ejecutarse en el siguiente orden:
+
+Retrofit_calculos.py: Constituye la función principal del programa y contiene el algoritmo de cálculo para el retrofit de los refrigerantes fluorados (R-507A, R-404A, R-134a y R-22) hacia R-290. Los datos de entrada requeridos para su ejecución se encuentran especificados dentro del propio archivo. Este script debe ejecutarse en primer lugar, ya que sus resultados constituyen la base para el funcionamiento de Retrofit_resultados.py.
+
+Retrofit_resultados.py: A partir de los resultados generados por Retrofit_calculos.py, este archivo genera una tabla paramétrica que compara el desempeño de los cinco refrigerantes estudiados (R-290, R-507A, R-404A, R-134a y R-22) para un barrido de potencias de 1 a 10 kW, con un paso de 1 kW.
+
+Retrofit_graficas.py: Contiene el código base para la elaboración de las gráficas comparativas entre refrigerantes. Las gráficas incluidas en el archivo corresponden a las utilizadas finalmente en el presente trabajo, aunque el script puede adaptarse para generar comparaciones adicionales según se requiera.
+
+
